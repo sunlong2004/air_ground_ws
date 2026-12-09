@@ -1,0 +1,44 @@
+mock_uav:
+  ros__parameters:
+    publish_rate_hz: 20.0
+    motion_radius_m: 1.0
+    angular_rate_rad_s: 0.15
+    uav_height_m: 1.5
+
+mock_ugv:
+  ros__parameters:
+    publish_rate_hz: 20.0
+    motion_radius_m: 1.0
+    angular_rate_rad_s: 0.15
+    uav_height_m: 1.5
+
+mock_perception:
+  ros__parameters:
+    publish_rate_hz: 20.0
+    uav_height_m: 1.5
+
+mock_estimator:
+  ros__parameters:
+    publish_rate_hz: 20.0
+    uav_height_m: 1.5
+
+mock_control:
+  ros__parameters:
+    publish_rate_hz: 20.0
+    motion_radius_m: 1.0
+    angular_rate_rad_s: 0.15
+    uav_height_m: 1.5
+
+mock_rendezvous:
+  ros__parameters:
+    publish_rate_hz: 10.0
+    motion_radius_m: 1.0
+    angular_rate_rad_s: 0.15
+
+mock_mission:
+  ros__parameters:
+    publish_rate_hz: 2.0
+
+mock_network:
+  ros__parameters:
+    publish_rate_hz: 1.0

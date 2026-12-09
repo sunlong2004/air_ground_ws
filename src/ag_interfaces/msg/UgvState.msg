@@ -1,0 +1,7 @@
+std_msgs/Header header
+string drive_mode
+geometry_msgs/Point position
+geometry_msgs/Quaternion orientation
+geometry_msgs/Vector3 linear_velocity
+geometry_msgs/Vector3 angular_velocity
+float32 battery_voltage

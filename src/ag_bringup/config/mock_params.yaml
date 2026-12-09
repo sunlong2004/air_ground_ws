@@ -1,0 +1,5 @@
+mock_publishers:
+  ros__parameters:
+    publish_rate_hz: 20.0
+    motion_radius_m: 1.0
+    uav_height_m: 1.5
