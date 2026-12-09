@@ -66,3 +66,30 @@ ros2 launch ag_bringup system.launch.py \
 - 真实模块通过 `ag_bringup/launch/modules.launch.py` 加入系统。
 - 替换某个 Mock 时，同时关闭对应的 `use_mock_*` 参数，避免重复发布同名 topic。
 - 模块接入前后都必须运行 `scripts/check_topics.sh` 和 `scripts/record_bag.sh`。
+
+## 核心接口
+
+| Topic | Message | Publisher | Rate |
+|---|---|---|---|
+| `/uav/state` | `ag_interfaces/msg/UavState` | A3 或 PX4 适配层 | ≥20 Hz |
+| `/ugv/state` | `ag_interfaces/msg/UgvState` | B1 | ≥20 Hz |
+| `/perception/relative_pose_raw` | `ag_interfaces/msg/RelativePoseRaw` | A1 | ≥20 Hz |
+| `/estimation/relative_state` | `ag_interfaces/msg/RelativeState` | A2 | ≥20 Hz |
+| `/uav/control_setpoint` | `ag_interfaces/msg/UavControlSetpoint` | A3 | ≥20 Hz |
+| `/ugv/trajectory` | `ag_interfaces/msg/UgvTrajectory` | B1 | ≥10 Hz |
+| `/rendezvous/reference` | `ag_interfaces/msg/RendezvousReference` | B2 | ≥10 Hz |
+| `/mission/state` | `ag_interfaces/msg/MissionState` | B3 | ≥2 Hz |
+| `/network/status` | `ag_interfaces/msg/NetworkStatus` | C2 | ≥1 Hz |
+
+完整接口约定见 `docs/interface_contract.md`。
+
+## 测试与记录
+
+```bash
+source /opt/ros/humble/setup.bash
+source install/setup.bash
+
+ros2 launch ag_bringup mock_system.launch.py
+bash scripts/check_topics.sh
+bash scripts/record_bag.sh P0_mock
+
