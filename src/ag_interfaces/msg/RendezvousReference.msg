@@ -1,0 +1,5 @@
+std_msgs/Header header
+geometry_msgs/Point rendezvous_position
+float64 rendezvous_time
+geometry_msgs/Twist uav_reference
+geometry_msgs/Twist ugv_reference

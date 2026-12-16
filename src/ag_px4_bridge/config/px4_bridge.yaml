@@ -1,0 +1,12 @@
+ag_px4_bridge:
+  ros__parameters:
+    px4_namespace: ''
+    publish_rate_hz: 20.0
+    world_frame: world
+    control_enabled: false
+    use_px4_timestamp: true
+    position_timeout_s: 1.0
+    setpoint_timeout_s: 0.5
+    auto_offboard: false
+    auto_arm: false
+    offboard_warmup_cycles: 10
